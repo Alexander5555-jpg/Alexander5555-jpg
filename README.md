@@ -3,7 +3,7 @@
 I'm currently learning Python and building small projects for fun.
 
 ### Currently learning
-- Python
+- Rust
 - GNU EMACS & Magit
 - Git & GitHub
 - Problem solving
