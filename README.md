@@ -1,4 +1,4 @@
-### Projects
+# Projects
 - [BMI-calculator] (https://github.com/Alexander5555-jpg/BMI-calculator.git) - my first Python project
 
 ## Contact
