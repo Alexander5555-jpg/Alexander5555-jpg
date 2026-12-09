@@ -1,6 +1,6 @@
 # Projects
-- [BMI-calculator] (https://github.com/Alexander5555-jpg/BMI-calculator.git) - my first Python project
-- [Beach-Adventure] (https://github.com/Alexander5555-jpg/Beach-Adventure.git) - my first Rust project
+- [BMI Calculator] (https://github.com/Alexander5555-jpg/bmi-calculator.git) - my first Python project
+- [Island Game] (https://github.com/Alexander5555-jpg/island-game.git) - my first Rust project
 
 ## crates.io
 https://crates.io/users/Alexander5555-jpg
